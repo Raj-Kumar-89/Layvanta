@@ -14,7 +14,7 @@ A full-stack web application for discovering, browsing, and organizing website t
 
 ## Overview
 
-The **Mini SaaS Template Store** is a full-stack web application developed as part of an internship selection task. The project demonstrates practical skills in full-stack web development, RESTful API design, database integration, and user authentication. It showcases the ability to build a functional web application by integrating frontend and backend components with secure data management.
+The **Layvanta** is a full-stack web application developed as part of an internship selection task. The project demonstrates practical skills in full-stack web development, RESTful API design, database integration, and user authentication. It showcases the ability to build a functional web application by integrating frontend and backend components with secure data management.
 
 The application separates the frontend and backend into dedicated directories, with PostgreSQL providing persistent data storage.
 
